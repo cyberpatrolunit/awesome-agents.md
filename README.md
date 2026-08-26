@@ -360,6 +360,7 @@ Real-world projects implementing AGENTS.md, AGENT.md, or CLAUDE.md for AI agent 
 - [hfblog/hfblog](https://github.com/AnswerDotAI/hfblog/blob/main/agents.md) - A blog repo demonstrating usage of `agents.md`. ![](https://img.shields.io/github/stars/AnswerDotAI/hfblog?style=social)
 - [sst/opencode](https://github.com/sst/opencode) - Issue/discussion on `AGENT.md` vs `AGENTS.md`, showing ecosystem early-stage. ![](https://img.shields.io/github/stars/sst/opencode?style=social)
 - [anthropics/claude-code](https://github.com/anthropics/claude-code) - Discussion of adding support for `AGENTS.md`. ![](https://img.shields.io/github/stars/anthropics/claude-code?style=social)
+- [cyberpatrolunit/agentready](https://github.com/cyberpatrolunit/agentready) - Free web + CLI generator that builds a tailored `AGENTS.md` (and `CLAUDE.md`) from a repo manifest — detects 30+ frameworks, runs fully client-side. [Try it](https://getagentready.dev) ![](https://img.shields.io/github/stars/cyberpatrolunit/agentready?style=social)
 - [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) - CLI tool with 160+ ready-to-use AI agents, custom commands, MCPs, and complete project templates for Claude Code. [Browse templates](https://www.aitmpl.com/agents) ![](https://img.shields.io/github/stars/davila7/claude-code-templates?style=social)
 
 ## Contribute
